@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-014611-B6ED-SixSixRamseyNumberEqualsOneHundredFifteen",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "fdb47d4239a4ad1d2a4928a8e39016b047cb77d181780d90500725e8cab484ee",
+      "source": {
+        "revision": "8765eb7e090a7a068de9ddc112cefd0f1112c840",
+        "path": "README.md",
+        "sha256": "c1f843d3afabb3ca37384ef9b1e8b574bf9a4fa5b173910642ed83a9500dc14e",
+        "authors": [
+          "Fabrizio Tamburini"
+        ],
+        "locator": "Version 2, p. 14, classical prime-sequence scaffold and persistence paragraph selecting one hundred fifteen. See also Table III on p. 9.",
+        "prior_credit": "Kalbfleisch established the lower bound of one hundred two. Radziszowski's 2026 survey reports an upper bound of one hundred sixty from Angeltveit and McKay."
+      },
+      "reading": {
+        "en": {
+          "statement": "Tamburini’s heuristic predicts that $R(6,6)=115$. In other words, 115 is the least number of vertices such that every simple graph on that many vertices contains a clique of size 6 or an independent set of size 6.",
+          "title": "Tamburini’s prediction of one hundred fifteen for the six-six Ramsey number",
+          "value": "The selected heuristic prediction becomes a concrete test of the six-six threshold. The equality requires an avoiding graph on one hundred fourteen vertices and the guarantee on one hundred fifteen vertices."
+        },
+        "zh": {
+          "statement": "Tamburini 的启发式方法预测 $R(6,6)=115$。也就是说，115 是满足下述性质的最小顶点数。任意具有该顶点数的简单图都包含大小为 6 的团或大小为 6 的独立集。",
+          "title": "Tamburini 对六六拉姆齐数的预测值一百一十五",
+          "value": "这个等式给出了检验六六拉姆齐阈值的具体目标。它要求一百一十四顶点上的规避构造，以及一百一十五顶点上对所有图成立的保证。"
+        }
+      }
+    }
+  }
 }
